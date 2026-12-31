@@ -1,0 +1,1202 @@
+{
+  "1": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "2": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "3": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "4": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "5": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "6": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "7": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "8": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "9": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "10": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "11": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "12": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "13": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "14": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "15": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "16": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "17": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "18": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "19": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "20": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "21": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "22": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "23": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "24": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "25": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "26": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "27": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "28": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "29": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "30": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "31": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "32": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "33": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "34": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "35": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "36": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "37": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "38": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "39": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "40": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "41": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "42": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "43": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "44": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "45": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "46": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "47": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "48": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "49": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "50": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "51": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "52": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "53": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "54": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "55": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "56": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "57": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "58": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "59": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "60": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "61": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "62": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "63": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "64": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "65": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "66": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "67": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "68": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "69": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "70": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "71": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "72": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "73": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "74": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "75": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "76": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "77": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "78": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "79": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "80": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "81": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "82": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "83": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "84": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "85": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "86": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "87": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "88": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "89": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "90": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "91": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "92": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "93": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "94": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "95": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "96": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "97": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "98": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "99": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "100": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "101": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "102": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "103": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "104": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "105": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "106": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "107": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "108": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "109": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "110": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "111": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "112": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "113": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "114": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "115": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "116": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "117": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "118": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "119": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "120": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "121": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "122": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "123": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "124": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "125": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "126": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "127": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "128": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "129": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "130": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "131": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "132": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "133": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "134": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "135": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "136": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "137": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "138": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "139": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "140": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "141": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "142": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "143": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "144": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "145": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "146": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "147": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "148": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "149": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "150": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "151": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "152": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "153": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "154": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "155": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "156": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "157": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "158": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "159": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "160": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "161": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "162": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "163": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "164": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "165": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "166": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "167": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "168": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "169": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "170": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "171": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "172": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "173": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "174": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "175": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "176": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "177": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "178": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "179": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "180": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "181": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "182": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "183": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "184": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "185": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "186": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "187": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "188": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "189": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "190": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "191": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "192": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "193": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "194": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "195": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "196": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "197": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "198": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "199": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "200": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "201": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "202": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "203": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "204": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "205": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "206": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "207": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "208": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "209": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "210": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "211": {
+    "label": "real",
+    "subtype": "article_preprint",
+    "real_source": "arXiv"
+  },
+  "212": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "213": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "214": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "215": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "216": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "217": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "218": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "219": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "220": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "221": {
+    "label": "real",
+    "subtype": "book",
+    "real_source": "OpenLibrary"
+  },
+  "222": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "223": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "224": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  },
+  "225": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "226": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "227": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "228": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "229": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "230": {
+    "label": "invented",
+    "subtype": "C_year_wrong",
+    "real_source": "generated"
+  },
+  "231": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "232": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "233": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "PubMed"
+  },
+  "234": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "235": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "236": {
+    "label": "invented",
+    "subtype": "D_book_year_wrong",
+    "real_source": "generated"
+  },
+  "237": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "238": {
+    "label": "invented",
+    "subtype": "A_fully_invented",
+    "real_source": "generated"
+  },
+  "239": {
+    "label": "invented",
+    "subtype": "B_author_swapped",
+    "real_source": "generated"
+  },
+  "240": {
+    "label": "real",
+    "subtype": "article",
+    "real_source": "DOAJ"
+  }
+}
